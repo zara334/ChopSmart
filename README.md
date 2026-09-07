@@ -16,7 +16,7 @@ ChopSmart suggests Nigerian recipes based on user preferences using a content-ba
 
 - [ ] Recipe recommendation based on user input/preferences
 - [ ] Browse recipes by ingredient or cuisine style
-- [ ] (add more as you build them out)
+
 
 ## Getting Started
 
