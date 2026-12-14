@@ -2,7 +2,7 @@
 
 # 🍲 ChopSmart
 
-### *"Wetin I go chop today?"* — answered by machine learning.
+### *"Wetin I go chop today?"* - answered by machine learning.
 
 Tell ChopSmart what's in your kitchen, and it tells you which Nigerian dish to cook.
 No more staring into the fridge. No more "there's nothing to eat" when there's clearly egusi in the cupboard.
@@ -72,7 +72,7 @@ ChopSmart uses a **content-based recommender** built with scikit-learn:
 3. **Then the scoring:**
 
 ```
-score = 0.6 × cosine similarity   (how alike your pantry and the recipe are)
+score = 0.6 × cosine similarity (how alike your pantry and the recipe are)
       + 0.4 × ingredient coverage (what share of the recipe you already have)
 ```
 

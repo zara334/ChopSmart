@@ -59,7 +59,7 @@ function submit() {
         id="ingredient-input"
         v-model="draft"
         list="ingredient-suggestions"
-        placeholder="e.g. rice, tomato, onion — press Enter to add"
+        placeholder="e.g. rice, tomato, onion - press Enter to add"
         autocomplete="off"
         @keydown="onKeydown"
       />
